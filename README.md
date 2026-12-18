@@ -1,6 +1,6 @@
 # TropicTaste | Fruit classification with KNN
 
-[View notebook](fruit_classification.ipynb) · [Open in Colab](https://colab.research.google.com/github/malleo98/progetto_tropictaste-knn-classification/blob/main/fruit_classification.ipynb)
+[View notebook](fruit_classification.ipynb) · [Open in Colab](https://colab.research.google.com/github/matteocasella98/progetto_tropictaste-knn-classification/blob/main/fruit_classification.ipynb)
 
 Can five physical measurements distinguish apples, bananas, oranges, grapes and kiwis? The selected classifier correctly labelled **92 of 100 held-out fruits**. Five of the eight errors were kiwis or apples classified as oranges.
 
